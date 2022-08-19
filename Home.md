@@ -8,3 +8,6 @@ Welcome to the dsa_preparation wiki!
 * https://www.udemy.com/course/data-structures-and-algorithms-bootcamp-in-python/
 * https://www.codespaces.com/best-data-structures-and-algorithms-courses-classes.html
 * Programming, Data structures and algorithms using python -- by Professor Madhavan
+* https://nptel.ac.in/courses
+* https://www.udemy.com/course/python-for-data-structures-algorithms-and-interviews/
+* https://practice.geeksforgeeks.org/courses/dsa-self-paced?utm_source=article&utm_medium=article&utm_campaign=dsa-self-paced
