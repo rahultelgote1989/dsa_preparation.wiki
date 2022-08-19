@@ -1,0 +1,7 @@
+Welcome to the dsa_preparation wiki!
+
+# Python based DSA Learning resources and references
+* https://www.classcentral.com/report/best-algos-data-structure-courses/#3
+* https://www.udemy.com/course/data-structures-and-algorithms-bootcamp-in-python/
+* Python 3: Project-based Python, Algorithms, Data Structures [Udemy]
+* https://www.udemy.com/course/python-for-data-structures-algorithms-and-interviews/?ranMID=39197&ranEAID=bRlYYE3R7kA&ranSiteID=bRlYYE3R7kA-CvmzGU1rMwjK6BtOpW8k1g&LSNPUBID=bRlYYE3R7kA&utm_source=aff-campaign&utm_medium=udemyads
