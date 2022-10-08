@@ -11,3 +11,10 @@ Welcome to the dsa_preparation wiki!
 * https://nptel.ac.in/courses
 * https://www.udemy.com/course/python-for-data-structures-algorithms-and-interviews/
 * https://practice.geeksforgeeks.org/courses/dsa-self-paced?utm_source=article&utm_medium=article&utm_campaign=dsa-self-paced
+
+
+System Design:
+
+https://medium.com/coderbyte/system-design-interview-roadmap-and-resources-e22d702b44da
+https://www.freecodecamp.org/news/software-design/
+https://towardsdev.com/learning-system-design-in-a-systematic-way-dcc7a12023d4
